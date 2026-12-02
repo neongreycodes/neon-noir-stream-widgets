@@ -6,16 +6,15 @@ Want your Apple Music playing in the background of your show, with the track on 
 
 ```mermaid
 flowchart LR
-    music["🎵 Apple Music"] --> bgm["🔀 Background Music<br/>virtual audio device"]
-    bgm --> speaker["🔊 Your speaker"]
-    bgm -- "as your microphone" --> site["💬 Chat site"]
-    music -- "track + cover" --> app["💜 Neon Noir app"]
-    site -.-> ext["🧩 Extension"]
-    ext -. "how loud it is" .-> app
-    app --> obs["🎬 OBS<br/>player + visualizer"]
+    music["🎵 Apple Music"] --> bgm["🔀 Background Music"]
+    bgm --> speaker["🔊 Speaker"]
+    bgm -- "as your mic" --> site["💬 Chat site"]
+    music -- "track" --> app["💜 Neon Noir app"]
+    site -. "how loud" .-> app
+    app --> obs["🎬 OBS"]
 ```
 
-Your music goes to the site as your **microphone**, so your viewers hear it. The app reads the track from Apple Music for the player, and the extension tells it how loud your broadcast is for the visualizer.
+Your music goes to the site as your **microphone**, so your viewers hear it. The app reads the track from Apple Music for the player, and the extension (next to your chat) tells it how loud your broadcast is for the visualizer.
 
 Heads up: this is **pure music, no voice**. That's my setup. If yours looks different, you'll have to figure that part out yourself. 😉
 
