@@ -34,7 +34,7 @@ Heads up: this is **pure music, no voice**. That's my setup and it's what I use.
 3. Open **System Settings → Sound**. Under **Output**, pick the new **Multi-Output Device**. Under **Input**, pick **Background Music**.
 4. In Chrome, on the chat site, pick **Background Music** as your **microphone**.
 
-Now your music plays in your room *and* goes straight into your stream. Keep the browser extension running: it switches off the browser's voice filtering, which otherwise squashes music into something tinny. With it, your playlist sounds the way it should. 🎶
+Now your music plays in your room *and* goes straight into your stream. Keep the browser extension running: it switches off the browser's voice filtering, which otherwise squashes music into something tinny. With it, your playlist sounds the way it should. 🎶 And it's how the [visualizer](features.md#the-visualizer) hears your music.
 
 ---
 
