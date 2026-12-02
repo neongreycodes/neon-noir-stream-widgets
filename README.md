@@ -41,7 +41,7 @@ Everything has its own switch in the app's **Features** view, so you only show w
 ## A better-looking stream
 
 - **OBS builds your picture.** Same camera, same room, but suddenly you get lighting tweaks, crops, scenes and overlays.
-- **HD webcam.** The extension asks your camera for 1080p, and steps down gracefully if it can't.
+- **HD webcam.** The extension asks your camera for HD (720p), and steps down gracefully if it can't.
 - **Clean sound.** The extension switches off the site's voice filter, so your music comes through clean instead of sounding like a phone call.
 
 ## Bonus: your music on stream (Mac)
