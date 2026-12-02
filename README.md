@@ -1,56 +1,86 @@
-![Neon Noir Stream Widgets on stream: a tip banner with confetti, the teaser pill, and the Latest Tip and Latest Rating cards over a neon-lit webcam picture](images/hero-beta2.jpg)
-
 # Neon Noir Stream Widgets (beta)
 
 Hey, I'm **Neon Grey** 💜 I stream on **webcammodels.com / cammedia.com**, and at some point I got tired of my stream looking like every other stream. So I built myself a little neon toolbox. It worked so well that I'm sharing it with you.
 
-Here's the idea in three sentences:
+### ⬇️ [Get the latest release](https://github.com/neongreycodes/neon-noir-stream-widgets/releases/latest)
 
-1. **Better picture.** Instead of handing the site your raw webcam, you let **OBS** build your stream and send it out as a **virtual webcam**. Same camera, same room, but suddenly you get lighting tweaks, crops, scenes and overlays, and your whole stream just looks *better*.
-2. **The browser extension listens.** It sits in your browser next to the chat and passes everything that happens there (tips, ratings, slot spins, dice rolls, tip menu requests, dare wheel spins, and the room chat if you want it on stream) on to the app. Bonus: it also asks your camera for 1080p (and steps down gracefully if your camera can't), and switches off the voice filter, so your music comes through clean instead of sounding like a phone call.
-3. **The app puts on the show.** The overlay app (for **macOS and Windows**) runs quietly in the background and serves little local web pages with all the widgets. You add them to OBS as a browser source, and they light up right on your stream.
+The app (Mac or Windows) plus the browser extension. **What's new** is always in the release notes on that page.
 
-> **🔒 Your stuff stays yours.** No accounts, no tracking, no analytics. The app and the extension don't collect or send anywhere what you or your viewers do. Everything runs locally on your computer: the extension talks only to the app (via `localhost`), and the app talks only to OBS. Yes, for the music visualizer the extension listens along to your broadcast, but all it measures is how loud it is: nothing gets recorded, stored or changed in your stream. The app's log keeps only errors, never names or chat lines. Only two little things go online: a peek at this GitHub page (when the app starts and every 6 hours) to see if there's an update, and (Mac) when a song has no cover art, the app asks Apple's iTunes search for one using just the song title and artist.
->
-> *My lawyer just cleared his throat, so: this describes what the app does, it is no legal promise in the actual sense.*
+## How it works
 
-### What lights up on your stream
+```mermaid
+flowchart LR
+    cam["📷 Webcam"] --> obs["🎬 OBS"]
+    obs -- "virtual camera" --> site["💬 Chat site"]
+    site -- "tips, dares…" --> ext["🧩 Extension"]
+    ext --> app["💜 Neon Noir app"]
+    app -- "overlays" --> obs
+```
 
-- **Chat events with faces:** tip and 5-star rating banners with the sender's animated avatar, [slot and dice](docs/features.md#dice-roll-and-slot-spins) animations, confetti. Lots of confetti.
-- **[Tip menu requests](docs/features.md#tip-menu-requests):** "neonwonderland requested Wave hello", right on your stream, fireworks included.
-- **[Dare Wheel](docs/features.md#the-dare-wheel):** a viewer spins your dare wheel on the site, *you* are the dial, and the dare the chat drew rises in under you.
-- **[Teaser](docs/features.md#the-teaser):** a little side pill that says whatever *you* want. Your words, your icon.
-- **[Be right back](docs/features.md#be-right-back):** a full-screen away screen, even with live chat, for when you need to pee. Sorry. For when you need to *powder your nose*.
-- **[Room chat on stream](docs/features.md#room-chat-on-stream):** the site's chat, with avatars and emojis.
-- **[Now playing](docs/features.md#music-on-stream-macos)** (macOS only): your Apple Music track with cover and progress bar, your own text, and an electric visualizer that crackles along with your music.
-- **[Themes](docs/features.md#themes):** Neon Noir Dark (neon at night) and Light (the same street by day).
-- **HD webcam + clean audio:** thanks to the extension, see above.
+The **extension** sits next to your chat and passes on what happens there. The **app** turns it into overlays on a little local web page. **OBS** puts that page on top of your webcam and sends the whole picture back to the site as your camera. Your viewers see it all.
 
-Everything has its own on/off switch, so you only show what you want.
+## Your chat, on your stream
 
-### Get started
+| When… | your stream shows |
+| --- | --- |
+| someone **tips** | a banner with their animated avatar, confetti (lots), and the **Latest Tip** card |
+| someone gives you **5 stars** | a rating banner with stars, and the **Latest Rating** card |
+| someone buys from your **tip menu** | "neonwonderland requested Wave hello · 40 tokens", fireworks included |
+| someone spins your **dare wheel** | the **Dare Wheel**: you're the dial, a neon light circles you, and the chat's dare rises in under you 😎 |
+| you spin the **slots** or roll the **dice** | the game at the top left, with your avatar in front |
+| your **room chats** | a chat box with avatars and the site's emojis (off until you turn it on; private messages never show) |
 
-1. **[Basic setup](docs/setup.md):** OBS, OBS as your webcam, and (Mac) music on your stream. Once, then it's just there.
-2. **[Install the widgets](docs/install.md):** download, app, browser extension, pairing, one OBS source. Five steps.
-3. **[Features](docs/features.md):** switch on what you like and make the teaser yours.
-4. Something off? **[Troubleshooting](docs/troubleshooting.md)** has you covered.
+**And a few extras:**
 
-Downloads are always on the **[latest release](https://github.com/neongreycodes/neon-noir-stream-widgets/releases/latest)** page.
+- **Teaser:** a little pill on your stream that says whatever you want.
+- **Be right back:** a full-screen away screen in one click, even as a live chat. Tips that come in meanwhile wait until you're back.
+- **Two looks:** Neon Noir Dark (neon at night) and Light (the same street by day).
 
-> **Windows friends:** Windows is still **experimental**. The app installs and connects to the extension, but I haven't fully tested the overlays on Windows yet, and there's no music widget there yet. If you're on Windows, your feedback helps me the most.
+Everything has its own switch in the app's **Features** view, so you only show what you want.
 
-> **This is a beta.** Things may still break, and that's okay, that's what betas are for. If something acts weird or you have an idea, tell me: DM me on webcammodels.com when I'm online, send Fan Mail when I'm offline, or open a [GitHub issue](https://github.com/neongreycodes/neon-noir-stream-widgets/issues). The log helps me a lot (see [Troubleshooting](docs/troubleshooting.md)). Thanks for testing! 🖤
+## A better-looking stream
 
-### Talk to me 💬
+- **OBS builds your picture.** Same camera, same room, but suddenly you get lighting tweaks, crops, scenes and overlays.
+- **HD webcam.** The extension asks your camera for HD (720p), and steps down gracefully if it can't.
+- **Clean sound.** The extension switches off the site's voice filter, so your music comes through clean instead of sounding like a phone call.
 
-I'm curious about everything: what works, what feels clunky, where setup got you stuck, what you think of the colours, fonts and animations on stream, and which widget you'd love to see next. Using a widget on your stream? Show me, I'd love to see it! 💜
+## Bonus: your music on stream (Mac)
 
-- **Found a bug?** Open an [issue](https://github.com/neongreycodes/neon-noir-stream-widgets/issues).
-- **Ideas, questions, show and tell?** Come hang out in [Discussions](https://github.com/neongreycodes/neon-noir-stream-widgets/discussions).
-- No question is too small, and beginners are very welcome. Be kind and open-minded: everyone is welcome here, whoever you are. 🌈
+Your Apple Music track with cover and progress bar, your own little text, and electric bars that crackle along with the beat. It needs a bit of audio setup once: **[the music guide](docs/music.md)**.
+
+## Install
+
+Four steps: OBS as your webcam, the app, the extension, connect it all. You do it once. **[→ The install guide](docs/install.md)**
+
+## 🔒 Your stuff stays yours
+
+No accounts, no tracking, no analytics. Everything runs on your computer: the extension talks only to the app, and the app only to OBS. For the visualizer the extension listens along to your broadcast, but it only measures how loud it is: nothing gets recorded or stored. The log keeps only errors, never names or chat lines. Only two little things go online: a peek at this page for updates (when the app starts and every 6 hours), and (Mac) Apple's iTunes search for a missing cover, with just the song title and artist.
+
+*My lawyer just cleared his throat, so: this describes what the app does, it is no legal promise in the actual sense.*
+
+## Something off?
+
+| Problem | What to do |
+| --- | --- |
+| The extension says **App not running** / **Not paired** | Start the app / enter the pairing code again. |
+| The OBS source is **empty** | Is the app running, and the URL the one from the app's **Copy** button? If another program uses the app's port, the app's Settings tell you. Right-click the source → **Refresh**. |
+| Tips show, but **slots and dice don't** | Your chat username in the app must match your name on the site. |
+| The **Dare Wheel** doesn't spin | Turn it on in **Features → Tips**. Your dares live in the site's dare wheel. |
+| No **OBS Virtual Camera** on the site | Start the virtual camera in OBS first, then reload the site. |
+
+Still stuck? Click **Show log** in the app and send me the `app.log`.
+
+## Talk to me 💬
+
+This is a **beta**: things may break, and that's what betas are for. **Windows** is still experimental (no music widget there yet), so Windows friends, your feedback helps me the most.
+
+- **Bugs:** open an [issue](https://github.com/neongreycodes/neon-noir-stream-widgets/issues), or DM me on webcammodels.com when I'm online, Fan Mail when I'm offline.
+- **Ideas, questions, show and tell:** come hang out in [Discussions](https://github.com/neongreycodes/neon-noir-stream-widgets/discussions). Using a widget on your stream? Show me, I'd love to see it! 💜
+
+No question is too small, beginners are very welcome. Be kind: everyone is welcome here, whoever you are. 🌈
 
 ---
 
-Music overlay based on [apple-music-obs-overlay](https://github.com/m-shintaro/apple-music-obs-overlay) by Shintaro Matsumoto (MIT). App, extension and overlays use the Inter Display font (SIL OFL 1.1) and Font Awesome 4.7 (SIL OFL 1.1 / MIT); the overlays also use canvas-confetti (ISC), Magic UI's Retro Grid (MIT) and audiocn's Electric Bar Visualizer by OrcDev (MIT).
+Music overlay based on [apple-music-obs-overlay](https://github.com/m-shintaro/apple-music-obs-overlay) by Shintaro Matsumoto (MIT). Uses the Inter Display font (SIL OFL 1.1), Font Awesome 4.7 (SIL OFL 1.1 / MIT), canvas-confetti (ISC), Magic UI's Retro Grid (MIT) and audiocn's Electric Bar Visualizer by OrcDev (MIT).
 
 Made with love (and too much neon) by Neon Grey. 💜
