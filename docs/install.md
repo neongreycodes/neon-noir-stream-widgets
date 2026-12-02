@@ -41,7 +41,7 @@ Closing the settings window does **not** stop the app (that's on purpose): it ke
 - **Mac:** in the menu bar at the top right (clicking the app's Dock icon also opens the window).
 - **Windows:** in the system tray at the bottom right (maybe behind the **^** arrow).
 
-It offers **Open settings** and **Quit**.
+It offers **Open settings** and **Quit**. Only one copy of the app runs at a time: starting it again just brings up the open window.
 
 ---
 
@@ -70,7 +70,7 @@ The window has two views, switched at the top: **Settings** (who you are and how
 1. **Chat username:** your name on the chat site, then **Save**. The app needs it to recognise *your* slot spins, dice rolls, ratings and tip menu requests.
 2. **Your avatar:** the app grabs it from your cam site profile by itself. If it can't find one, it tells you why right there.
 3. **Browser extension:** the app shows a pairing code like `K7QM-4XPA` (there's a **Copy** button). Click the extension icon in the browser, type the code and click **Pair**. The popup now says **Connected to the app**, and the app says **Connected**. While nothing is connected, a little dot sits on the Settings tab to nag you.
-4. **Browser Source URL:** the address for OBS, with a **Copy** button. You need it in [step 5](#5-add-it-to-obs).
+4. **Browser Source URL:** the address for OBS, with a **Copy** button. You need it in [step 5](#5-add-it-to-obs). If another program already uses the app's port, this card tells you. The app keeps trying and starts the overlays by itself once the port is free.
 5. **Overlay theme:** pick the look you like; **Neon Noir Dark** is the default. It changes in OBS within 2 seconds.
 
 The pairing code makes sure only *your* extension can send events to your overlays. Nobody else gets to throw confetti on your stream.
