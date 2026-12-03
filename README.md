@@ -1,6 +1,6 @@
 # Neon Noir Stream Widgets (beta)
 
-![Neon Noir Stream Widgets: your chat, live on stream. Tips, ratings, dares, slots and your music become neon overlays in OBS.](docs/images/hero-dark.png)
+![Neon Noir Stream Widgets: your chat, live on stream. Tips, ratings, dares, slots and your music become Neon Noir overlays in OBS, Streamlabs or Meld. Runs on your computer: no accounts, no tracking. Mac · Windows beta.](docs/images/hero-dark.png)
 
 Hey, I'm **Neon Grey** 💜 I stream on **webcammodels.com / cammedia.com**, and at some point I got tired of my stream looking like every other stream. So I built myself a little neon toolbox. It worked so well that I'm sharing it with you.
 
@@ -10,9 +10,9 @@ The app (Mac or Windows) plus the browser extension. **What's new** is always in
 
 ## How it works
 
-![How it works: your webcam goes into OBS, OBS sends the picture to the chat site as a virtual camera, the extension passes tips, dares and chat from the site to the paired Neon Noir app, and the app sends overlays back into OBS. All on your computer.](docs/images/diagram-dark.png)
+![How it works: your webcam goes into your streaming app (OBS, Streamlabs or Meld), which sends the picture to the chat site as a virtual camera and on to your viewers. The extension passes tips, dares and chat from the site to the paired Neon Noir app, and the app sends overlays back into your streaming app. All on your computer.](docs/images/diagram-dark.png)
 
-The **extension** sits next to your chat and passes on what happens there. The **app** turns it into overlays on a little local web page. **OBS** puts that page on top of your webcam and sends the whole picture back to the site as your camera. Your viewers see it all.
+The **extension** sits next to your chat and passes on what happens there. The **app** turns it into overlays on a little local web page. Your **streaming app** (OBS, Streamlabs or Meld) puts that page on top of your webcam and sends the whole picture back to the site as your camera. Your viewers see it all.
 
 ## Your chat, on your stream
 
@@ -35,7 +35,7 @@ Everything has its own switch in the app's **Features** view, so you only show w
 
 ## A better-looking stream
 
-- **OBS builds your picture.** Same camera, same room, but suddenly you get lighting tweaks, crops, scenes and overlays.
+- **Your streaming app builds your picture.** Same camera, same room, but suddenly you get lighting tweaks, crops, scenes and overlays.
 - **HD webcam.** The extension asks your camera for HD (720p), and steps down gracefully if it can't.
 - **Clean sound.** The extension switches off the site's voice filter, so your music comes through clean instead of sounding like a phone call.
 
@@ -45,11 +45,11 @@ Your Apple Music track with cover and progress bar, your own little text, and el
 
 ## Install
 
-Four steps: OBS as your webcam, the app, the extension, connect it all. You do it once. **[→ The install guide](docs/install.md)**
+Four steps: OBS as your webcam, the app, the extension, connect it all. You do it once. On Streamlabs Desktop or Meld Studio instead? Works too, the guide shows you where things are. **[→ The install guide](docs/install.md)**
 
 ## 🔒 Your stuff stays yours
 
-No accounts, no tracking, no analytics. Everything runs on your computer: the extension talks only to the app, and the app only to OBS. For the visualizer the extension listens along to your broadcast, but it only measures how loud it is: nothing gets recorded or stored. The log keeps only errors, never names or chat lines. Only two little things go online: a peek at this page for updates (when the app starts and every 6 hours), and (Mac) Apple's iTunes search for a missing cover, with just the song title and artist.
+No accounts, no tracking, no analytics. Everything runs on your computer: the extension talks only to the app, and the app only to your streaming app. For the visualizer the extension listens along to your broadcast, but it only measures how loud it is: nothing gets recorded or stored. The log keeps only errors, never names or chat lines. Only two little things go online: a peek at this page for updates (when the app starts and every 6 hours), and (Mac) Apple's iTunes search for a missing cover, with just the song title and artist.
 
 *My lawyer just cleared his throat, so: this describes what the app does, it is no legal promise in the actual sense.*
 
