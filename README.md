@@ -50,7 +50,7 @@ Your Apple Music track with cover and progress bar, your own little text, and el
 
 ## Install
 
-Four steps: OBS as your webcam, the app, the extension, connect it all. You do it once. **[→ The install guide](docs/install.md)**
+Four steps: OBS as your webcam, the app, the extension, connect it all. You do it once. On Streamlabs Desktop or Meld Studio instead? Works too, the guide shows you where things are. **[→ The install guide](docs/install.md)**
 
 ## 🔒 Your stuff stays yours
 

@@ -12,7 +12,7 @@ Open the **[latest release](https://github.com/neongreycodes/neon-noir-stream-wi
 | a Windows PC (experimental) | `Neon.Noir.Stream.Widgets_…_x64-setup.exe` |
 | Chrome, Edge or Brave | `neon-noir-stream-widgets-extension-….zip` |
 
-You also need **[OBS](https://obsproject.com)** (free).
+You also need **[OBS](https://obsproject.com)** (free). Already streaming with **Streamlabs Desktop** or **Meld Studio**? Keep it, [it works too](#not-on-obs).
 
 ## 1. OBS as your webcam
 
@@ -40,6 +40,19 @@ Closing the window doesn't stop the app: it keeps your overlays running from the
 2. Copy the **pairing code**, click the extension icon, paste it, **Pair**. Both say **Connected**.
 3. In OBS, add a **Browser** source on top of your webcam: URL `http://localhost:8787/neonnoirwidgets/` (or just hit **Copy** in the app), size `1920` × `1080`.
 4. Switch on what you like in **Features**. Done, you're glowing. ✨
+
+## Not on OBS?
+
+Any streaming app with a **browser source** and a **virtual camera** can wear the neon. The steps stay the same, only the names change:
+
+| In OBS | [Streamlabs Desktop](https://streamlabs.com/streamlabs-live-streaming-software) | [Meld Studio](https://meldstudio.co) |
+| --- | --- | --- |
+| Video Capture Device | Video Capture Device | Video Device layer |
+| Browser source | Browser Source | Browser source |
+| Start Virtual Camera | Settings → Virtual Webcam → **Install**, then **Start Virtual Webcam** | turn on its **Virtual Camera** |
+| On the site: **OBS Virtual Camera** | **Streamlabs Desktop** | Meld's virtual camera |
+
+Use the same URL and size as in step 4. If the virtual camera doesn't show up on the site, start it first, then reload the site.
 
 ## Updates
 
