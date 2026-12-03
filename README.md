@@ -1,5 +1,7 @@
 # Neon Noir Stream Widgets (beta)
 
+![Neon Noir Stream Widgets: your chat, live on stream. Tips, ratings, dares, slots and your music become neon overlays in OBS.](docs/images/hero-dark.png)
+
 Hey, I'm **Neon Grey** 💜 I stream on **webcammodels.com / cammedia.com**, and at some point I got tired of my stream looking like every other stream. So I built myself a little neon toolbox. It worked so well that I'm sharing it with you.
 
 ### ⬇️ [Get the latest release](https://github.com/neongreycodes/neon-noir-stream-widgets/releases/latest)
@@ -8,14 +10,7 @@ The app (Mac or Windows) plus the browser extension. **What's new** is always in
 
 ## How it works
 
-```mermaid
-flowchart LR
-    cam["📷 Webcam"] --> obs["🎬 OBS"]
-    obs -- "virtual camera" --> site["💬 Chat site"]
-    site -- "tips, dares…" --> ext["🧩 Extension"]
-    ext --> app["💜 Neon Noir app"]
-    app -- "overlays" --> obs
-```
+![How it works: your webcam goes into OBS, OBS sends the picture to the chat site as a virtual camera, the extension passes tips, dares and chat from the site to the paired Neon Noir app, and the app sends overlays back into OBS. All on your computer.](docs/images/diagram-dark.png)
 
 The **extension** sits next to your chat and passes on what happens there. The **app** turns it into overlays on a little local web page. **OBS** puts that page on top of your webcam and sends the whole picture back to the site as your camera. Your viewers see it all.
 
