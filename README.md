@@ -20,15 +20,16 @@ The **extension** sits next to your chat and passes on what happens there. The *
 | --- | --- |
 | someone **tips** | a banner with their animated avatar, confetti (lots), and the **Latest Tip** card |
 | someone gives you **5 stars** | a rating banner with stars, and the **Latest Rating** card |
-| someone buys from your **tip menu** | "neonwonderland requested Wave hello · 40 tokens", fireworks included |
+| someone buys from your **tip menu** | "neonwonderland requested Wave hello · 40 tokens", confetti included |
 | someone spins your **dare wheel** | the **Dare Wheel**: you're the dial, a neon light circles you, and the chat's dare rises in under you 😎 |
 | you spin the **slots** or roll the **dice** | the game at the top left, with your avatar in front |
 | your **room chats** | a chat box with avatars and the site's emojis (off until you turn it on; private messages never show) |
 
 **And a few extras:**
 
-- **Teaser:** a little pill on your stream that says whatever you want.
-- **Be right back:** a full-screen away screen in one click, even as a live chat. Tips that come in meanwhile wait until you're back.
+- **Teaser:** a little pill in the top-left corner that says whatever you want. It steps aside while a banner or the Dare Wheel plays.
+- **One thing at a time:** tips, ratings, games and dare spins play one after the other, never on top of each other.
+- **Be right back:** a full-screen away screen in one click, with your music's electric bars around you, or as a live chat. Tips that come in meanwhile wait until you're back.
 - **Two looks:** Neon Noir Dark (neon at night) and Light (the same street by day).
 
 Everything has its own switch in the app's **Features** view, so you only show what you want.

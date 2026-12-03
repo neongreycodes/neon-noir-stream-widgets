@@ -38,7 +38,7 @@ All in the app's **Features** view:
 
 - **Player:** **Audio Player → On stream** shows your track with cover and progress bar at the bottom left (and on Be right back, if you like).
 - **Your own text:** every 30 seconds the player swaps the title for two lines of yours, "Now Playing" and a short line. Write them in the **Teaser** card, or switch **Audio Player text** off and the song always stays.
-- **Visualizer:** switch on **Visualizer** in the **Audio Player** card and electric bars crackle along right above the player. Bars, width, intensity, sparks and glow live in the **Teaser** card. In Light they turn white with a frosty glow.
+- **Visualizer:** switch on **Visualizer** in the **Audio Player** card and electric bars crackle along right above the player. Bars, width, intensity, sparks and glow live in the **Teaser** card. In Light they turn white with a frosty glow. On **Be right back** they spread out as a wide band on both sides of your avatar (on the classic screen, not with the live chat).
 
 ## Something off?
 
